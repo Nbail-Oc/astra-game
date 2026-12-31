@@ -1,0 +1,34 @@
+MILL ROAD | SOUND EFFECTS AND DISPATCH
+
+The following six recordings are by Joseph Sardin / BigSoundBank.
+Individual source pages checked 31 December 2026. Each recording is CC0.
+https://creativecommons.org/publicdomain/zero/1.0/
+No attribution or fee required. Credits are included voluntarily.
+All extracts are trimmed, filtered, loudness matched, faded, converted to mono and encoded at 24 kHz for browser playback.
+
+Breathless Man, #1103 | breath and breath2
+https://bigsoundbank.com/breathless-man-s1103.html
+
+Crackling Radio #2, #0313 | static
+https://bigsoundbank.com/crackling-radio-2-s0313.html
+
+2 Ton Siren, #1464 | sirens
+https://bigsoundbank.com/ambulance-siren-2-s1464.html
+
+Fast Steps on Concrete, #1318 | step
+https://bigsoundbank.com/fast-steps-on-concrete-s1318.html
+
+Zombie #3, #2108 | snarl
+https://bigsoundbank.com/zombie-3-s2108.html
+
+Train Horn #3, #2847 | horn
+https://bigsoundbank.com/train-horn-3-s2847.html
+
+Dispatch calls | desk and radio
+Original English dialogue for this fictional game. Voice generated with OpenAI Sound and edited for a band-limited radio. No real emergency recording. OpenAI terms apply to the generated output.
+https://openai.com/policies/terms-of-use/
+
+Weapon, environment, footstep, infected and interaction synthesis and the Web Audio engine
+Graveyard Shift, copyright (c) 2026 ethanplusai, MIT
+https://github.com/ethanplusai/zombies/tree/4bc991d2a11b036df6a9e81baac0fc7d8d16972c
+Full license included with the game in CREDITS.txt.
