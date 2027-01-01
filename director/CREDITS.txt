@@ -32,3 +32,5 @@ Weapon, environment, footstep, infected and interaction synthesis and the Web Au
 Graveyard Shift, copyright (c) 2026 ethanplusai, MIT
 https://github.com/ethanplusai/zombies/tree/4bc991d2a11b036df6a9e81baac0fc7d8d16972c
 Full license included with the game in CREDITS.txt.
+
+Mill yard at dawn, bicycle bell and steel shutter created for Mill Road with OpenAI Sound. Trimmed, faded and encoded for WebAudio.
