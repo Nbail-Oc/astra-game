@@ -37,6 +37,8 @@ Full license included with the game in CREDITS.txt.
 
 Mill yard at dawn, bicycle bell and steel shutter created for Mill Road with OpenAI Sound. Trimmed, faded and encoded for WebAudio.
 
+Rain.ogg by ジダネ (public domain), high-pass filtered and looped for Mill Road. https://commons.wikimedia.org/wiki/File:Rain.ogg
+
 Mill Road opening film supplied by the creator (Higgsfield). Illustrated briefing created with ChatGPT image generation. Narration supplied by the creator, generated in ElevenLabs with Aravinda - Dark Fiction Narrator.
 
 MIT License
